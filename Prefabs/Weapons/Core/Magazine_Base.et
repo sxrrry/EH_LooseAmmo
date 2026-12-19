@@ -1,0 +1,101 @@
+GenericEntity {
+ ID "CA6BE4D6BB2D1077"
+ components {
+  Persistence "{64D2ADC0F6F4D51F}" {
+  }
+  AICombatPropertiesComponent "{59CE86D96C332DDF}" {
+   Priority 20
+   UsedAgainst 0x13 0
+  }
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "#AR-Magazine_Name"
+     Description "#AR-Magazine_Name"
+    }
+    CustomAttributes {
+     SCR_ItemOfInterestAttribute "{5556C918268A1683}" {
+      m_InterestType AMMO
+     }
+    }
+    CommonItemType "AMMO"
+    m_Size SLOT_1x1
+    m_SlotType SLOT_BACKPACK
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   InheritVisibility 1
+  }
+  RigidBody "{571B0382401B1385}" {
+   ModelGeometry 1
+  }
+  SCR_MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "#AR-Magazine_Name"
+    Description "#AR-Magazine_Name"
+    m_MagIndicator SCR_MagazineIndicatorConfiguration "{5866951DE2665916}" : "{7C114BA7C59E198D}Configs/WeaponInfo/MagazineIndicators/box.conf" {
+    }
+   }
+   DeleteWhenEmpty 1
+  }
+  LooseAmmoEmptyMagazineComponent "{6ACB0C71AA000001}" {
+  }
+  SCR_SoundDataComponent "{5B18D200EBB5EA25}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D209080A5D15}" {
+     m_sSoundProject "{732E79E70E9548B0}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Rifle_Magazine.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundProject "{732E79E70E9548B0}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Rifle_Magazine.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{1A283D8590069597}Sounds/Weapons/_SharedData/Drop/Weapons_Drop_Rifle_Magazine.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  ActionsManagerComponent "{F092E6B0537754FD}" {
+   ActionContexts {
+    UserActionContext "{5086F9AB010868CE}" {
+     ContextName "default"
+     Position PointInfo "{5086F9AC96DB9752}" {
+      Offset 0 0.025 0
+     }
+     Radius 0.15
+    }
+   }
+   additionalActions {
+    SCR_PickUpItemAction "{51EED12BE042E459}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{51EED12BE54D5CEC}" {
+      Name "#AR-Inventory_PickUp"
+      m_sIconName "pick-up"
+     }
+    }
+    SCR_AttachItemFromInventoryAction "{5A1E58F7D9256374}" {
+     ParentContextList {
+      "magazine"
+     }
+     UIInfo SCR_ActionUIInfo "{5A1E58F7D137DE75}" {
+      Name "#AR-UserAction_Attach"
+      m_sIconName "magazine"
+     }
+     CanAggregate 1
+     "Inventory action" 1
+    }
+   }
+  }
+  RplComponent "{E052E71DC0B9FEC3}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{5122ECC99BB2EE56}" {
+  }
+ }
+ Flags 0x400003 0
+}

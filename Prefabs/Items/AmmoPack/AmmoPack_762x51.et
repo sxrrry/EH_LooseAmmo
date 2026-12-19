@@ -1,0 +1,24 @@
+GenericEntity : "{6ACB0C71AA000200}Prefabs/Items/AmmoPack/AmmoPack_Base.et" {
+ ID "{6ACB0C71AA000104}"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#LA-AmmoPack_762x51_Name"
+     Description "#LA-AmmoPack_762x51_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 1.04
+    }
+   }
+  }
+  RigidBody "{6ACB0C71AA000206}" {
+   Mass 1.04
+  }
+  LooseAmmoPackComponent "{6ACB0C71AA000207}" {
+   m_ConsumableEffect LooseAmmoUnpackEffect "{6ACB0C71AA000208}" {
+    m_sAmmoPrefab "{AEE281CAE3864EA4}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_762x51_Loose.et"
+   }
+  }
+ }
+}

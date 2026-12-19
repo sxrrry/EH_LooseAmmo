@@ -1,0 +1,100 @@
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
+ ID "879B79AC79744A23"
+ components {
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "#LA-Ammo_762x51_Name"
+     Description "#LA-Ammo_762x51_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0
+     SizeSetupStrategy Manual
+     ItemVolume 250
+     RestingUP Up
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D2D34338621F08}" {
+      CameraPreset Left
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 0.45
+      FOV 16
+      ShowAllChildrens 1
+     }
+    }
+   }
+   WeightPerAmmo 0.0254
+  }
+  SCR_MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell LooseAmmoMagazineWell "{3E3FA987F4BD4BEE}" {
+   }
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "#LA-Ammo_762x51_Name"
+    Description "#LA-Ammo_762x51_Description"
+    m_sAmmoCaliber "#AR-AmmunitionID_762x51mm"
+   }
+   MaxAmmo 40
+   AmmoConfig "{CDB4F707FD564F7A}Configs/Weapons/Ammo/LooseAmmo/Ammo_762x51_Loose.conf"
+   AmmoMapping {
+    0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8 0 1 2 3
+   }
+   m_eRepackingRule CAN_WITH_SAME_MAGAZINE
+   m_iRoundLoadingTime 400
+   m_iRoundExtractingTime 50
+  }
+  LooseAmmoStackComponent "{6ACB0C71A0040F00}" {
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{2B14C5AE3CF41F84}Assets/Weapons/Ammo/Bullets/762x51/Cartridge_762x51.xob"
+  }
+  SlotManagerComponent "{6ACB0C71A0040E00}" {
+   Slots {
+    EntitySlotInfo Round01 {
+     Offset 0.014 0.000 0.009
+     Angles 0 28 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round02 {
+     Offset -0.013 0.001 0.011
+     Angles 0 78 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round03 {
+     Offset 0.016 0.003 -0.010
+     Angles 0 137 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round04 {
+     Offset -0.015 0.004 -0.013
+     Angles 0 203 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round05 {
+     Offset 0.002 0.002 0.019
+     Angles 0 312 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round06 {
+     Offset 0.024 0.005 -0.001
+     Angles 0 6 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round07 {
+     Offset -0.025 0.005 -0.002
+     Angles 0 95 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round08 {
+     Offset 0.003 0.008 0.002
+     Angles 0 168 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+    EntitySlotInfo Round09 {
+     Offset -0.004 0.009 -0.006
+     Angles 0 249 0
+     Prefab "{6ACB0C71B0040000}Prefabs/Weapons/Magazines/LooseAmmo/Parts/Round_762x51.et"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+GenericEntity {
+ ID "7D1E5A9C00000005"
+ components {
+  MeshObject "{7D1E5A9C00000045}" {
+   Object "{1DB75A1FD5B12823}Assets/Weapons/Ammo/Bullets/127x99/Cartridge_127x99.xob"
+  }
+ }
+}

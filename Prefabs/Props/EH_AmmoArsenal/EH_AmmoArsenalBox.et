@@ -1,0 +1,124 @@
+GenericEntity : "{54986385A6AF77B2}Prefabs/Props/Military/Arsenal/ArsenalBoxes/ArsenalBox_Base.et" {
+ ID "BB17627708680ADD"
+ components {
+  SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+   m_eSupportedArsenalItemTypes 65574
+   m_OverwriteArsenalConfig SCR_ArsenalItemListConfig "{97EF130C8EAE17D0}" {
+    m_aArsenalItems {
+     SCR_ArsenalItemStandalone "{2CFF8B8228CA781D}" {
+      m_eItemType MACHINE_GUN
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{7D1E5A9C00000004}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_127x108_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{9CAEE9325D23A2D5}" {
+      m_eItemType MACHINE_GUN
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{7D1E5A9C00000003}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_127x99_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{851063271F2696C4}" {
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{7B5A42CC65F9411D}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_545x39_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{618D7F33AD5E4734}" {
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{653ABC6B24544868}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_556x45_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{021F31B4755AEE62}" {
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{CFB8E2E16B6B4C8A}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_762x39_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{CBE933F63582E1E5}" {
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{AEE281CAE3864EA4}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_762x51_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{61999B0C9BEFE03F}" {
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{48EE5561E3884077}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_762x54_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{42A986E97FA9ED30}" {
+      m_eItemType PISTOL
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{16AB172E02D64806}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_9x18_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{3B75DE499C2FE6CE}" {
+      m_eItemType PISTOL
+      m_eItemMode AMMUNITION
+      m_iSupplyCost 0
+      m_ItemResourceName "{8E9575D42A0F452D}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_9x19_Loose.et"
+     }
+     SCR_ArsenalItemStandalone "{0CBB59BF48705802}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{7D1E5A9C000000A3}Prefabs/Items/AmmoPack/AmmoPack_127x108.et"
+     }
+     SCR_ArsenalItemStandalone "{8035F31478C8EB60}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{7D1E5A9C000000A2}Prefabs/Items/AmmoPack/AmmoPack_127x99.et"
+     }
+     SCR_ArsenalItemStandalone "{456BD8187070DD0F}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000102}Prefabs/Items/AmmoPack/AmmoPack_545x39.et"
+     }
+     SCR_ArsenalItemStandalone "{D923C0AB8CCB2CCF}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000101}Prefabs/Items/AmmoPack/AmmoPack_556x45.et"
+     }
+     SCR_ArsenalItemStandalone "{9143C89724356808}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000103}Prefabs/Items/AmmoPack/AmmoPack_762x39.et"
+     }
+     SCR_ArsenalItemStandalone "{BE95E4FDD81A2F0B}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000104}Prefabs/Items/AmmoPack/AmmoPack_762x51.et"
+     }
+     SCR_ArsenalItemStandalone "{B9B9BEC9D2E617DE}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000105}Prefabs/Items/AmmoPack/AmmoPack_762x54.et"
+     }
+     SCR_ArsenalItemStandalone "{D10D76E5B5F18BDF}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000107}Prefabs/Items/AmmoPack/AmmoPack_9x18.et"
+     }
+     SCR_ArsenalItemStandalone "{4AAB92DE07E03343}" {
+      m_eItemType EQUIPMENT
+      m_eItemMode CONSUMABLE
+      m_iSupplyCost 0
+      m_ItemResourceName "{6ACB0C71AA000106}Prefabs/Items/AmmoPack/AmmoPack_9x19.et"
+     }
+    }
+   }
+   m_bCheckFactionForOverwriteArsenalConfig 0
+  }
+  UniversalInventoryStorageComponent "{56F2C6D15FE6C4CE}" {
+   Attributes SCR_ItemAttributeCollection "{56F2C6D6A36680FB}" {
+    ItemDisplayName SCR_InventoryUIInfo "{56F2C6D6A229E091}" {
+     Name "#LA-AmmoArsenal_Name"
+     Description "#LA-AmmoArsenal_Description"
+    }
+   }
+  }
+ }
+}

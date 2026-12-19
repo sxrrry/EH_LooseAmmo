@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{AEE281CAE3864EA4}Prefabs/Weapons/Magazines/LooseAmmo/Ammo_762x51_Loose.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

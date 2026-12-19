@@ -1,0 +1,62 @@
+GenericEntity : "{C95E11C60810F432}Prefabs/Items/Core/Item_Base.et" {
+ ID "6ACB0C71AA000200"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName SCR_InventoryUIInfo "{5222EB4D07D865FA}" {
+     Name "#LA-AmmoPack_Base_Name"
+     Description "#LA-AmmoPack_Base_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.8
+     SizeSetupStrategy Manual
+     ItemDimensions 6 10 3
+     ItemVolume 400
+     DimensionScaler 0.01
+     RestingUP Left
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{6ACB0C71AA000201}" {
+     AnimationInstance "{4FCBEA45CAEBC9C0}anims/workspaces/player/player_main_1h.asi"
+     AnimationIKPose "{3E5C93E85F05C6B5}Assets/Weapons/Grenades/RGD5/anims/anm/p_rgd5_ik.anm"
+     AnimationAttachments {
+      AnimationAttachmentInfo "{6ACB0C71AA000202}" {
+       AnimGraph "{883777E45A6C4DA1}Assets/Items/Medicine/Workspaces/Gauze_01.agr"
+       AnimInstance "{79BD98038DD60F88}Assets/Items/Medicine/Workspaces/Gauze_01_player.asi"
+       BindingName "Gadget"
+      }
+     }
+    }
+    CustomAttributes {
+     ItemActionAnimAttributes "{6ACB0C71AA000203}" {
+      AnimationGraphTemplate "{DFFC0A34A77ADCB4}anims/workspaces/player/player_main.agr"
+      ActionAnimationCommandName "CMD_HealSelf"
+      AllowMovementDuringAction 1
+     }
+     PreviewRenderAttributes "{6ACB0C71AA000204}" {
+      CameraPreset Left
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 1.4
+      FOV 10
+      AspectRatio 1
+     }
+    }
+   }
+  }
+  MeshObject "{6ACB0C71AA000205}" {
+   Object "{1041DD8FAEC7302B}Assets/LooseAmmo/AmmoPack/AmmoPack.xob"
+  }
+  RigidBody "{6ACB0C71AA000206}" {
+   Mass 0.8
+   LinearDamping 0.5
+   AngularDamping 0.5
+   ModelGeometry 1
+  }
+  LooseAmmoPackComponent "{6ACB0C71AA000207}" {
+   m_eAnimVariable ADRIANOV
+   m_eUseMask 7
+   m_ConsumableEffect LooseAmmoUnpackEffect "{6ACB0C71AA000208}" {
+    m_bDeleteOnUse 1
+   }
+  }
+ }
+}

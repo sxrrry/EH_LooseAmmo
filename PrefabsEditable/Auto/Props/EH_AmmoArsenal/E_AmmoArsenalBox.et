@@ -1,0 +1,43 @@
+GenericEntity : "{BB17627708680ADD}Prefabs/Props/EH_AmmoArsenal/EH_AmmoArsenalBox.et" {
+ ID "7D1E5A9C000000D1"
+ components {
+  SCR_EditableSystemComponent "{7D1E5A9C000000D2}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_EntityType SYSTEM
+   m_UIInfo SCR_EditableEntityUIInfo "{7D1E5A9C000000D3}" {
+    Name "#LA-AmmoArsenal_Name"
+    Description "#LA-AmmoArsenal_Description"
+    Icon "{824477FA49F8A432}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Arsenal_Ammo.edds"
+    m_Image "{8B4F7DA8583B4AB3}UI/Textures/EditorPreviews/Auto/Props/Military/Compositions/FIA/E_ArsenalBox_CIV.edds"
+    m_sFaction ""
+    m_aAuthoredLabels {
+     FACTION_NONE TRAIT_ARSENAL
+    }
+    m_aAutoLabels {
+     ENTITYTYPE_SYSTEM SIZE_S TRAIT_REARMING
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{7D1E5A9C000000D4}" {
+      m_BudgetType SYSTEMS
+      m_Value 4
+     }
+    }
+   }
+   m_Flags 773
+  }
+  SCR_PreviewEntityComponent "{7D1E5A9C000000D5}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{7D1E5A9C000000D6}" {
+     m_iParentID -1
+     m_Mesh "{56326B665211D386}Assets/Props/Military/AmmoBox/ArsenalBox_01/ArsenalBox_01.xob"
+     m_Flags EDITABLE
+     m_Shape MESH
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+}

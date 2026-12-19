@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 0.586 0.349 0.148 1
+ NormalPower 4
+ NMOMap "{579B921646232DC5}Assets/_SharedData/Wallpaper/ST_Wallpaper_01_NMO.edds"
+}

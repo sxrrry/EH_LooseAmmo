@@ -1,0 +1,25 @@
+GenericEntity : "{6ACB0C71AA000200}Prefabs/Items/AmmoPack/AmmoPack_Base.et" {
+ ID "7D1E5A9C000000A1"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 1.2
+     ItemDimensions 13 22 7
+     ItemVolume 4200
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6ACB0C71AA000204}" {
+      CameraDistanceToItem 2.6
+     }
+    }
+   }
+  }
+  MeshObject "{6ACB0C71AA000205}" {
+   Object "{7D1E5A9C000000B1}Assets/LooseAmmo/AmmoPackLarge/AmmoPackLarge.xob"
+  }
+  RigidBody "{6ACB0C71AA000206}" {
+   Mass 1.2
+  }
+ }
+}

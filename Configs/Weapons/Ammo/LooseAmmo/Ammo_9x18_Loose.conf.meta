@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F1AD18C7EBB7465E}Configs/Weapons/Ammo/LooseAmmo/Ammo_9x18_Loose.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}
