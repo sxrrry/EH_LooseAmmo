@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{4495B7BB66ECD906}ammo_anim_out.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "ammo_anim_out.blend"
+   SourceProfile "270_UpperBodyABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}

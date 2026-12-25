@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{FB130A5F82D872BF}ammo_anim_in.anm"
+ Configurations {
+  TXAResourceClass PC {
+   SourcePath "ammo_anim_in.blend"
+   SourceProfile "122_UpperBodyABS_LeftArmABS"
+  }
+  TXAResourceClass XBOX_ONE : PC {
+  }
+  TXAResourceClass XBOX_SERIES : PC {
+  }
+  TXAResourceClass PS4 : PC {
+  }
+  TXAResourceClass PS5 : PC {
+  }
+  TXAResourceClass HEADLESS : PC {
+  }
+ }
+}
